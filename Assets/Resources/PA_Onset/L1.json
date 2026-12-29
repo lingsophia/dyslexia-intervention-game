@@ -1,0 +1,15 @@
+[
+    /*      Q           t1      a1          t2      a2      */
+    ["b",	"baak3", 	"b",	"baak3", 	"p",	"paak3" ],
+    ["p",	"paak3", 	"b",	"baak3", 	"p",	"paak3" ],
+    ["b",	"biu1", 	"b",	"biu1", 	"p",	"piu1"  ],
+    ["p",	"piu1", 	"b",	"biu1", 	"p",	"piu1"  ],
+    ["b",	"bou2", 	"b",	"bou2", 	"p",	"pou2"  ],
+    ["p",	"pou2", 	"b",	"bou2", 	"p",	"pou2"  ],
+    ["b",	"baam6", 	"b",	"baam6", 	"p",	"paam6" ],
+    ["p",	"paam6", 	"b",	"baam6", 	"p",	"paam6" ],
+    ["b",	"bon4", 	"b",	"bon4", 	"p",	"pon4"  ],
+    ["p",	"pon4", 	"b",	"bon4", 	"p",	"pon4"  ],
+    ["b",	"beng5", 	"b",	"beng5", 	"p",	"peng5" ],
+    ["p",	"peng5", 	"b",	"beng5", 	"p",	"peng5" ]
+]

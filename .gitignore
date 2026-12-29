@@ -1,0 +1,87 @@
+# Unity generated.
+# Unanchored on purpose: these names are never legitimate content anywhere in
+# this repo, and anchoring them to the root is what let a whole nested Unity
+# project (Assets/Levels/Library + friends, ~11.5 MB) get committed.
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+*.log
+*.meta
+*.unity
+
+# Packages/ and ProjectSettings/ are tracked, but only as the real project's at
+# the repo root. A copy under Assets/ means a second Unity project was opened
+# there by mistake, so ignore those without un-tracking the root ones.
+[Aa]ssets/**/[Pp]ackages/
+[Aa]ssets/**/[Pp]roject[Ss]ettings/
+[Aa]ssets/**/[Aa]ssets/
+[Aa]ssets/**/[Aa]ssets.meta
+
+.utmp/
+.vsconfig
+
+# Blender backup files
+*.blend1
+*.blend1.meta
+
+# JetBrains Rider
+/[Aa]ssets/Plugins/Editor/JetBrains*
+*.DotSettings.user
+
+# Visual Studio / IDE
+.vs/
+.vscode/
+.idea/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity crash reports
+sysinfo.txt
+mono_crash.*
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+*.app
+crashlytics-build.properties
+
+# TestRunner generated files
+/[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+# Gradle
+.gradle/
+
+# Environment configuration (per-machine backend URLs)
+/Assets/Resources/env.txt
+/Assets/Resources/env.txt.meta
+
+# Signing
+*.keystore
+
+# OS
+.DS_Store

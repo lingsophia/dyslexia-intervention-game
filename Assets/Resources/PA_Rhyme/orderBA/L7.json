@@ -1,0 +1,17 @@
+[
+    /*Q                 v1      c1              a1                  v2      c2              a2          correct*/
+    ["ip3",	    "s",	"i",	"t",	"3",	"sit3",     "s",	"i",	"p",	"3",	"sip3",     "sip3"  ],
+    ["ap1",	    "k",	"a",	"t",	"1",	"kat1",     "k",	"a",	"p",	"1",	"kap1",     "kap1"  ],
+    ["ap1",	    "z",	"a",	"k",	"1",	"zak1",     "z",	"a",	"p",	"1",	"zap1",     "zap1"  ],
+    ["at1",	    "ng",	"a",	"k",	"1",	"ngak1",    "ng",	"a",	"t",	"1",	"ngat1",    "ngat1" ],
+    ["aap3",	"",	    "aa",	"t",	"3",	"aat3",    "",	    "aa",	"p",	"3",	"aap3",     "aap3"  ],
+    ["aap3",	"c",	"aa",	"t",	"3",	"caat3",    "c",	"aa",	"p",	"3",	"caap3",    "caap3" ],
+    ["aat3",	"b",	"aa",	"k",	"3",	"baak3",    "b",	"aa",	"t",	"3",	"baat3",    "baat3" ],
+    ["it3",	    "s",	"i",	"t",	"3",	"sit3",     "s",	"i",	"p",	"3",	"sip3",     "sit3"  ],
+    ["at1",	    "k",	"a",	"t",	"1",	"kat1",     "k",	"a",	"p",	"1",	"kap1",     "kat1"  ],
+    ["ak1",	    "z",	"a",	"k",	"1",	"zak1",     "z",	"a",	"p",	"1",	"zap1",     "zak1"  ],
+    ["ak1",	    "ng",	"a",	"k",	"1",	"ngak1",    "ng",	"a",	"t",	"1",	"ngat1",    "ngak1" ],
+    ["aat3",	"",	    "aa",	"t",	"3",	"aat3",    "",	    "aa",	"p",	"3",	"aap3",     "aat3"  ],
+    ["aat3",	"c",	"aa",	"t",	"3",	"caat3",    "c",	"aa",	"p",	"3",	"caap3",    "caat3" ],
+    ["aak3",	"b",	"aa",	"k",	"3",	"baak3",    "b",	"aa",	"t",	"3",	"baat3",    "baak3" ]
+]

@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Levels/Menu_Stage/Stage.unity
+    guid: b64eb0070fa434d079c82f756d79a138
+  - enabled: 1
+    path: Assets/Levels/Menu_Island/IslandMenu.unity
+    guid: f2ac8a9e50e1d46bbaf71e5d83a864c3
+  - enabled: 1
+    path: Assets/Levels/Menu_Island/Goal.unity
+    guid: b222102d4f821884b858f9c67c5d2bda
+  - enabled: 1
+    path: Assets/Levels/Menu_Login/Login.unity
+    guid: 71583975585da964a864992e698d5634
+  - enabled: 1
+    path: Assets/Levels/Change_Clothes/Change_Clothes.unity
+    guid: 8a0c0e60cb66c4e77b8a876451f672d5
+  - enabled: 1
+    path: Assets/Levels/Visual_Dot/Visual_Dot.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Levels/Visual_Click/Visual_Click.unity
+    guid: a7ab5b9cb608c44b4a2281a5b711befb
+  - enabled: 1
+    path: Assets/Levels/WM_Visual/WM_Visual.unity
+    guid: b2d60a37d397b4953bfc2f2551d65b42
+  - enabled: 1
+    path: Assets/Levels/Pitch_Dis/Pitch_Dis.unity
+    guid: 0336187e4e81848bda5d9ff1eb09ff7b
+  - enabled: 1
+    path: Assets/Levels/Rhythm_Dis/Rhythm_Dis.unity
+    guid: 63b7d789c2b52441e8525ff873734494
+  - enabled: 1
+    path: Assets/Levels/Pitch_Match/Pitch_Match.unity
+    guid: 12ccb94d4ef184688be28bf8c19c74d6
+  - enabled: 1
+    path: Assets/Levels/Rhythm_Rep/Rhythm_Rep.unity
+    guid: d2f3863b48d194144a8f8817b370b02b
+  - enabled: 1
+    path: Assets/Levels/WM_Auditory/WM_Auditory.unity
+    guid: 2e0acc4dab73e47f59cce77cc47c59c8
+  - enabled: 1
+    path: Assets/Levels/OR_Radical/OR_Radical.unity
+    guid: dd9389854bb476d46896f920fc8055b3
+  - enabled: 1
+    path: Assets/Levels/OR_Sub/OR_Sub.unity
+    guid: e5df91cecfb883f4e889ee52051b21d4
+  - enabled: 1
+    path: Assets/Levels/PA_Rhyme/PA_Rhyme.unity
+    guid: 5b6ac028956ae824696cf51f5ce77e78
+  - enabled: 1
+    path: Assets/Levels/PA_Onset/PA_Onset.unity
+    guid: 7ff146ca461ea454a9ac97dd0e8f1bee
+  - enabled: 1
+    path: Assets/Levels/PA_Tone/PA_Tone.unity
+    guid: 307f4917abeb23a4ea707fcc822d713f
+  - enabled: 1
+    path: Assets/Levels/PA_Tone/PA_Tone(HigherLevel).unity
+    guid: 20f76494b3e0ee74893024c6c90efe70
+  - enabled: 1
+    path: Assets/Levels/Record_RDN/Record_RDN.unity
+    guid: d6daa786b916e9e48ae3df0b66422f4c
+  - enabled: 1
+    path: Assets/Levels/Record_WR/Record_WR.unity
+    guid: 6e1a65b434f146e40ab196fb3916bd1c
+  - enabled: 1
+    path: Assets/Levels/MA_Char/MA_Char.unity
+    guid: 25f8a3fe5271e504995b2227b35ac83e
+  - enabled: 1
+    path: Assets/Levels/MA_SX/MA_SX.unity
+    guid: 762e40f758f7a024899f79e2abff0dfe
+  - enabled: 1
+    path: Assets/Levels/OPC_1_Drop/OPC_1_Drop.unity
+    guid: c0799224e77e5434ca90367c6e303cf5
+  - enabled: 1
+    path: Assets/Levels/OPC_2_Pick/OPC_2_Pick.unity
+    guid: 3b1e607c2a9105943a9f4762323a2990
+  - enabled: 1
+    path: Assets/Levels/SX_Order/SX_Order.unity
+    guid: 9e1450e4cc0940b4da8e872f56017d47
+  - enabled: 1
+    path: Assets/Levels/Menu_Island/Setting.unity
+    guid: c8ad34eb196aa314180d44a88fde1632
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

@@ -1,0 +1,15 @@
+[
+    /*      Q           t1      a1          t2      a2      */
+    ["w",	"wat1", 	"w",	"wat1", 	"j",	"jat1"  ],
+    ["j",	"jat1", 	"w",	"wat1", 	"j",	"jat1"  ],
+    ["w",	"wan5", 	"w",	"wan5", 	"j",	"jan5"  ],
+    ["j",	"jan5", 	"w",	"wan5", 	"j",	"jan5"  ],
+    ["w",	"wing6", 	"w",	"wing6", 	"j",	"jing6" ],
+    ["j",	"jing6", 	"w",	"wing6", 	"j",	"jing6" ],
+    ["w",	"waap2", 	"w",	"waap2", 	"j",	"jaap2" ],
+    ["j",	"jaap2", 	"w",	"waap2", 	"j",	"jaap2" ],
+    ["w",	"waai3", 	"w",	"waai3", 	"j",	"jaai3" ],
+    ["j",	"jaai3", 	"w",	"waai3", 	"j",	"jaai3" ],
+    ["w",	"waang5", 	"w",	"waang5", 	"j",	"jaang5"    ],
+    ["j",	"jaang5", 	"w",	"waang5", 	"j",	"jaang5"    ]
+]

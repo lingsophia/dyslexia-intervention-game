@@ -1,0 +1,186 @@
+[
+  [
+    {
+      "scene": "Visual_Dot",
+      "name": "螢火尋蹤",
+      "clothes": "Dot",
+      "levels": "10",
+      "insVid": "0, 0, 0, 0, 0, 1, 1, 1, 1, 1",
+      "levelID": "0",
+      "freeMode": "true"
+    },
+    {
+      "scene": "Visual_Click",
+      "name": "水果列隊",
+      "clothes": "click_boy,click_girl",
+      "levels": "10",
+      "insVid": "0, 0, 0, 0, 0, 1, 1, 1, 1, 1",
+      "levelID": "1",
+      "freeMode": "true"
+    },
+    {
+      "scene": "WM_Visual",
+      "name": "地鼠逐隻捉",
+      "clothes": "WM",
+      "levels": "5",
+      "insVid": "0, 0, 1, 1, 2",
+      "levelID": "2",
+      "freeMode": "true"
+    }
+  ],
+  [
+    {
+      "scene": "Pitch_Dis",
+      "name": "音高找不同",
+      "clothes": "pitch_clothes",
+      "levels": "4",
+      "insVid": "0, 0, 0, 0",
+      "levelID": "3", 
+      "freeMode": "true"
+    },
+    {
+      "scene": "Rhythm_Dis",
+      "name": "節拍找不同",
+      "clothes": "rhythm_boy,rhythm_girl",
+      "levels": "4",
+      "insVid": "0, 0, 0, 0",
+      "levelID": "4",
+      "freeMode": "true"
+    },
+    {
+      "scene": "Pitch_Match",
+      "name": "奶茶分音高",
+      "clothes": "IMG_3256",
+      "levels": "4",
+      "insVid": "0, 0, 0, 0",
+      "levelID": "5",
+      "freeMode": "true"
+    },
+    {
+      "scene": "Rhythm_Rep",
+      "name": "麻糬打拍子",
+      "clothes": "IMG_2924",
+      "levels": "4",
+      "insVid": "0, 0, 0, 0",
+      "levelID": "6",
+      "freeMode": "true"
+    },
+    {
+      "scene": "WM_Auditory",
+      "name": "食物輪住上",
+      "clothes": "sushi",
+      "levels": "4",
+      "insVid": "0, 1, 2, 3",
+      "levelID": "7"
+    }
+  ],
+  [
+    {
+      "scene": "PA_Onset",
+      "name": "聲母樂園",
+      "clothes": "PA_Onset_boy,PA_Onset_girl",
+      "levels": "10",
+      "insVid": "0, 1, 2, 3, 4, 5, 6, 7, 8, 9",
+      "levelID": "8", 
+      "freeMode": true
+    },
+    {
+      "scene": "OR_Radical",
+      "name": "釣字奇兵",
+      "clothes": "OR_boy,OR_girl",
+      "levels": "2",
+      "insVid": "0, 1",
+      "levelID": "9"
+    },
+    {
+      "scene": "PA_Rhyme",
+      "name": "音韻積木",
+      "clothes": "BrickSkirt,BrickTrousers",
+      "levels": "7",
+      "insVid": "0, 1, 2, 3, 4, 5, 6",
+      "levelID": "10", 
+      "freeMode": true
+    },
+    {
+      "scene": "OR_Sub",
+      "name": "尋部解碼",
+      "clothes": "ORSub_Boy,ORSub_Girl",
+      "levels": "2",
+      "insVid": "0, 1",
+      "levelID": "11",
+      "freeMode": true
+    },
+    {
+      "scene": "PA_Tone",
+      "name": "松鼠學聲調",
+      "clothes": "PA",
+      "levels": "2",
+      "insVid": "0, 1",
+      "levelID": "12"
+    }
+  ],
+  [
+    {
+      "scene": "MA_Char",
+      "name": "字海尋珠",
+      "clothes": "MA_boy,MA_girl",
+      "levels": "4",
+      "insVid": "0, 1, 2, 3",
+      "levelID": "13"
+    },
+    {
+      "scene": "OPC_1_Drop",
+      "name": "聞聲摘果",
+      "clothes": "OPC_boy",
+      "levels": "3",
+      "insVid": "0, 0, 0",
+      "levelID": "14",
+      "freeMode": true
+    },
+    {
+      "scene": "MA_SX",
+      "name": "探句藏詞",
+      "clothes": "MA_SX",
+      "levels": "2",
+      "insVid": "0, 0",
+      "levelID": "15", 
+      "freeMode": true
+    },
+    {
+      "scene": "OPC_2_Pick",
+      "name": "形聲果園",
+      "clothes": "OPC_girl",
+      "levels": "3",
+      "insVid": "0, 0, 0",
+      "levelID": "16", 
+      "freeMode": true
+    },
+    {
+      "scene": "SX_Order",
+      "name": "亂序迷熊",
+      "clothes": "Fantasy_bear2",
+      "levels": "6",
+      "insVid": "0, 0, 0, 0, 0, 0",
+      "levelID": "17", 
+      "freeMode": true
+    }
+  ],
+  [
+    {
+      "scene": "Record_RDN",
+      "name": "火車試煉 - 數字",
+      "clothes": "",
+      "levels": "4",
+      "insVid": "0, 0, 0, 0",
+      "levelID": "18"
+    },
+    {
+      "scene": "Record_WR",
+      "name": "火車試煉 - 讀字",
+      "clothes": "",
+      "levels": "4",
+      "insVid": "0, 0, 0, 0",
+      "levelID": "19"
+    }
+  ]
+]

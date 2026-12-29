@@ -1,0 +1,15 @@
+[
+  /*      Q           t1      a1          t2      a2      */
+  ["n", "nei5", "n", "nei5", "l", "lei5"],
+  ["l", "lei5", "n", "nei5", "l", "lei5"],
+  ["n", "nok6", "n", "nok6", "l", "lok6"],
+  ["l", "lok6", "n", "nok6", "l", "lok6"],
+  ["n", "nin4", "n", "nin4", "l", "lin4"],
+  ["l", "lin4", "n", "nin4", "l", "lin4"],
+  ["n", "ni2", "n", "ni2", "l", "li2"],
+  ["l", "li2", "n", "ni2", "l", "li2"],
+  ["n", "nai1", "n", "nai1", "l", "lai1"],
+  ["l", "lai1", "n", "nai1", "l", "lai1"],
+  ["n", "niu3", "n", "niu3", "l", "liu3"],
+  ["l", "liu3", "n", "niu3", "l", "liu3"]
+]

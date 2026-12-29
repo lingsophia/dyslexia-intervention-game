@@ -1,0 +1,15 @@
+[
+    /*      Q           t1      a1          t2      a2      */
+    ["z",	"zeng1", 	"z",	"zeng1", 	"c",	"ceng1" ],
+    ["c",	"ceng1", 	"z",	"zeng1", 	"c",	"ceng1" ],
+    ["z",	"zau2", 	"z",	"zau2", 	"c",	"cau2"  ],
+    ["c",	"cau2", 	"z",	"zau2", 	"c",	"cau2"  ],
+    ["z",	"zoi3", 	"z",	"zoi3", 	"c",	"coi3"  ],
+    ["c",	"coi3", 	"z",	"zoi3", 	"c",	"coi3"  ],
+    ["z",	"zong5", 	"z",	"zong5", 	"c",	"cong5" ],
+    ["c",	"cong5", 	"z",	"zong5", 	"c",	"cong5" ],
+    ["z",	"zaai5", 	"z",	"zaai5", 	"c",	"caai5" ],
+    ["c",	"caai5", 	"z",	"zaai5", 	"c",	"caai5" ],
+    ["z",	"zeot6", 	"z",	"zeot6", 	"c",	"ceot6" ],
+    ["c",	"ceot6", 	"z",	"zeot6", 	"c",	"ceot6" ]
+]

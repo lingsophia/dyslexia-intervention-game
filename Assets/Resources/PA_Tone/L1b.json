@@ -1,0 +1,21 @@
+[
+    ["jau1",	"jau1",	"jau2",	"jau1"],
+    ["jau2",	"jau1",	"jau2",	"jau2"],
+    ["jau1",	"jau1",	"jau4",	"jau1"],
+    ["jau4",	"jau1",	"jau4",	"jau4"],
+    ["jau1",	"jau1",	"jau5",	"jau1"],
+    ["jau5",	"jau1",	"jau5",	"jau5"],
+    ["jau3",	"jau3",	"jau2",	"jau3"],
+    ["jau2",	"jau3",	"jau2",	"jau2"],
+    ["jau3",	"jau3",	"jau4",	"jau3"],
+    ["jau4",	"jau3",	"jau4",	"jau4"],
+    ["jau3",	"jau3",	"jau5",	"jau3"],
+    ["jau5",	"jau3",	"jau5",	"jau5"],
+    ["jau6",	"jau6",	"jau2",	"jau6"],
+    ["jau2",	"jau6",	"jau2",	"jau2"],
+    ["jau6",	"jau6",	"jau4",	"jau6"],
+    ["jau4",	"jau6",	"jau4",	"jau4"],
+    ["jau6",	"jau6",	"jau5",	"jau6"],
+    ["jau5",	"jau6",	"jau5",	"jau5"]
+]
+// Q -> P1 -> P2

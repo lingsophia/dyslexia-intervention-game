@@ -1,0 +1,15 @@
+[
+    /*Q                 v1      c1              a1                  v2      c2              a2          correct*/
+    ["aap1",	"d",	"aa",	"p",    "1",	"daap1",	"d",    "a",	"p",    "1",	"dap1",     "daap1"  ],
+    ["aat2",	"w",	"aa",	"t",    "2",	"waat2",	"w",    "a",	"t",    "2",	"wat2",     "waat2"  ],
+    ["aak6",	"l",	"aa",	"k",    "6",	"laak6",	"l",    "a",	"k",    "6",	"lak6",     "laak6"  ],
+    ["aam3",	"z",	"aa",	"m",    "3",	"zaam3",	"z",    "a",	"m",    "3",	"zam3",     "zaam3"  ],
+    ["aan5",	"m",	"aa",	"n",    "5",	"maan5",	"m",    "a",	"n",    "5",	"man5",     "maan5"  ],
+    ["aang4",	"h",	"aa",	"ng",   "4",	"haang4",	"h",    "a",	"ng",   "4",	"hang4",    "haang4" ],
+    ["ap1",	    "d",	"aa",	"p",    "1",	"daap1",	"d",    "a",	"p",    "1",	"dap1",     "dap1"  ],
+    ["at2",	    "w",	"aa",	"t",    "2",	"waat2",	"w",    "a",	"t",    "2",	"wat2",     "wat2"  ],
+    ["ak6",	    "l",	"aa",	"k",    "6",	"laak6",	"l",    "a",	"k",    "6",	"lak6",     "lak6"  ],
+    ["am3",	    "z",	"aa",	"m",    "3",	"zaam3",	"z",    "a",	"m",    "3",	"zam3",     "zam3"  ],
+    ["an5",	    "m",	"aa",	"n",    "5",	"maan5",	"m",    "a",	"n",    "5",	"man5",     "man5"  ],
+    ["ang4",    "h",	"aa",	"ng",   "4",	"haang4",	"h",    "a",	"ng",   "4",	"hang4",    "hang4" ]
+]

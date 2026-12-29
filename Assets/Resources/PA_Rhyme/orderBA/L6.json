@@ -1,0 +1,19 @@
+[
+    /*Q                 v1      c1              a1                  v2      c2              a2          correct*/
+    ["im3",	    "h",	"i",	"n",	"3",	"hin3",     "h",	"i",	"m",	"3",	"him3",     "him3"  ],
+    ["on3",	    "g",	"o",	"ng",	"3",	"gong3",    "g",	"o",	"n",	"3",	"gon3",    "gon3"  ],
+    ["am1",	    "z",	"a",	"n",	"1",	"zan1",     "z",	"a",	"m",	"1",	"zam1",     "zam1"  ],
+    ["am1",	    "h",	"a",	"ng",	"1",	"hang1",    "h",	"a",	"m",	"1",	"ham1",    "ham1"  ],
+    ["an4",	    "p",	"a",	"ng",	"4",	"pang4",    "p",	"a",	"n",	"4",	"pan4",    "pan4"  ],
+    ["aam4",    "ng",	"aa",	"n",	"4",	"ngaan4",   "ng",	"aa",	"m",	"4",	"ngaam4",   "ngaam4"    ],
+    ["aam5",    "l",	"aa",	"ng",	"5",	"laang5",   "l",	"aa",	"m",	"5",	"laam5",   "laam5" ],
+    ["aan6",    "m",	"aa",	"ng",	"6",	"maang6",   "m",	"aa",	"n",	"6",	"maan6",   "maan6" ],
+    ["in3",	    "h",	"i",	"n",	"3",	"hin3",     "h",	"i",	"m",	"3",	"him3",     "hin3"  ],
+    ["ong3",    "g",	"o",	"ng",	"3",	"gong3",    "g",	"o",	"n",	"3",	"gon3",    "gong3" ],
+    ["an1",	    "z",	"a",	"n",	"1",	"zan1",     "z",	"a",	"m",	"1",	"zam1",     "zan1"  ],
+    ["ang1",    "h",	"a",	"ng",	"1",	"hang1",    "h",	"a",	"m",	"1",	"ham1",    "hang1" ],
+    ["ang4",    "p",	"a",	"ng",	"4",	"pang4",    "p",	"a",	"n",	"4",	"pan4",    "pang4" ],
+    ["aan4",    "ng",	"aa",	"n",	"4",	"ngaan4",   "ng",	"aa",	"m",	"4",	"ngaam4",   "ngaan4"    ],
+    ["aang5",   "l",	"aa",	"ng",	"5",	"laang5",   "l",	"aa",	"m",	"5",	"laam5",   "laang5"    ],
+    ["aang6",   "m",	"aa",	"ng",	"6",	"maang6",   "m",	"aa",	"n",	"6",	"maan6",   "maang6"    ]
+]

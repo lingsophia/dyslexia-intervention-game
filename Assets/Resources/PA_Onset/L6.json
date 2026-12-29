@@ -1,0 +1,15 @@
+[
+  /*      Q           t1      a1          t2      a2      */
+  ["ng", "ngaa3", "ng", "ngaa3", "ϕ", "aa3"],
+  ["ϕ", "aa3", "ng", "ngaa3", "ϕ", "aa3"],
+  ["ng", "ngo4", "ng", "ngo4", "ϕ", "o4"],
+  ["ϕ", "o4", "ng", "ngo4", "ϕ", "o4"],
+  ["ng", "ngau1", "ng", "ngau1", "ϕ", "au1"],
+  ["ϕ", "au1", "ng", "ngau1", "ϕ", "au1"],
+  ["ng", "ngeu5", "ng", "ngeu5", "ϕ", "eu5"],
+  ["ϕ", "eu5", "ng", "ngeu5", "ϕ", "eu5"],
+  ["ng", "ngaai5", "ng", "ngaai5", "ϕ", "aai5"],
+  ["ϕ", "aai5", "ng", "ngaai5", "ϕ", "aai5"],
+  ["ng", "ngon2", "ng", "ngon2", "ϕ", "on2"],
+  ["ϕ", "on2", "ng", "ngon2", "ϕ", "on2"]
+]

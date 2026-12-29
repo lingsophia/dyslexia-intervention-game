@@ -1,0 +1,15 @@
+[
+    /*      Q           t1      a1          t2      a2      */
+    ["d",	"deoi3", 	"d",	"deoi3", 	"t",	"toei3" ],
+    ["t",	"toei3", 	"d",	"deoi3", 	"t",	"toei3" ],
+    ["d",	"dai1", 	"d",	"dai1", 	"t",	"tai1"  ],
+    ["t",	"tai1", 	"d",	"dai1", 	"t",	"tai1"  ],
+    ["d",	"dung2", 	"d",	"dung2", 	"t",	"tung2" ],
+    ["t",	"tung2", 	"d",	"dung2", 	"t",	"tung2" ],
+    ["d",	"dei4", 	"d",	"dei4", 	"t",	"tei4"  ],
+    ["t",	"tei4", 	"d",	"dei4", 	"t",	"tei4"  ],
+    ["d",	"dau5", 	"d",	"dau5", 	"t",	"tau5"  ], 
+    ["t",	"tau5",  	"d",	"dau5", 	"t",	"tau5"  ], 
+    ["d",	"daa6", 	"d",	"daa6", 	"t",	"taa6"  ],
+    ["t",	"taa6", 	"d",	"daa6", 	"t",	"taa6"  ]
+]
